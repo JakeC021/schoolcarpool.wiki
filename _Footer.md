@@ -97,8 +97,6 @@
 2. Tap **Get started** or **Create account**.
 3. You are shown the passenger agreement. Read it and tap **I agree — continue**.
 
-![alt text](image.png)
-
 **Step 2 — Your details**
 
 4. Fill in:
