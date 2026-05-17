@@ -2,8 +2,8 @@
 
 **App:** SchoolPool  
 **School:** Sentinel Secondary School  
-**Parent portal:** `http://localhost:5173`  
-**Admin portal:** `http://localhost:5173/admin`  
+**Parent portal:** `https://sentinelsc.schoolpool.ca/`  
+**Admin portal:** `https://sentinelsc.schoolpool.ca//admin`  
 **Last updated:** 2026-05-17
 
 ---
@@ -54,7 +54,7 @@
    ```
    cd frontend && npm run dev
    ```
-4. Open `http://localhost:5173` in your browser.
+4. Open `https://sentinelsc.schoolpool.ca/` in your browser.
 
 > **Note:** The request cutoff window is currently set to **11 pm**. Ride requests can only be posted before 11 pm. If you are testing outside this window, adjust the cutoff hour in Admin → System Settings first.
 
@@ -77,7 +77,7 @@
 |-------|----------|------|
 | admin@test.com | admintest | admin |
 
-> Login at `http://localhost:5173/admin`
+> Login at `https://sentinelsc.schoolpool.ca//admin`
 
 ---
 
@@ -93,7 +93,7 @@
 
 **Step 1 — Agreements**
 
-1. Go to `http://localhost:5173`.
+1. Go to `https://sentinelsc.schoolpool.ca/`.
 2. Tap **Get started** or **Create account**.
 3. You are shown the passenger agreement. Read it and tap **I agree — continue**.
 
@@ -149,7 +149,7 @@
 
 #### Steps
 
-1. Go to `http://localhost:5173/login`.
+1. Go to `https://sentinelsc.schoolpool.ca//login`.
 2. Enter your email and password.
 3. Tap **Sign in**.
 
@@ -486,7 +486,7 @@ These can be triggered from the Admin portal (see Section 4.3).
 
 #### Steps
 
-1. Go to `http://localhost:5173/admin`.
+1. Go to `https://sentinelsc.schoolpool.ca//admin`.
 2. Enter `admin@test.com` and `admintest`.
 3. Tap **Sign in**.
 
