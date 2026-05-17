@@ -97,7 +97,7 @@
 2. Tap **Get started** or **Create account**.
 3. You are shown the passenger agreement. Read it and tap **I agree — continue**.
 
-[SCREENSHOT: Step 1 — Agreements screen with "I agree" button]
+![alt text](image.png)
 
 **Step 2 — Your details**
 
