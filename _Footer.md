@@ -58,7 +58,7 @@
 
 > **Note:** The request cutoff window is currently set to **11 pm**. Ride requests can only be posted before 11 pm. If you are testing outside this window, adjust the cutoff hour in Admin → System Settings first.
 
-[SCREENSHOT: Browser showing http://localhost:5173 home/landing screen]
+[SCREENSHOT: Browser showing  https://sentinelsc.schoolpool.ca/ home/landing screen]
 
 ---
 
